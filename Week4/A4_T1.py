@@ -1,4 +1,4 @@
-print("\nProgram starting.")
+print("Program starting.")
 start = int(input("Insert starting value: "))
 stop = int(input("Insert stopping value: "))
 print()
